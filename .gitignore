@@ -1,0 +1,27 @@
+# Large data files
+*.pbf
+*.osm
+*.osrm*
+*.csv
+ONSPD_AUG_2025_UK.csv
+postcodes_fast.parquet
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+venv/
+env/
+osrm_new_env/
+
+# Streamlit
+.streamlit/
+
+# Mac
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/
+*.swp
